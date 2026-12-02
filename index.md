@@ -68,11 +68,15 @@ Unités à inclure
 
 Choisis les éléments
 
+Nombre d’éléments
+
+Laisse vide pour tout prendre. Exemple : 10 = les 10 premiers (ou derniers) de la sélection, dans l’ordre de ta liste.
+
 Consigne
 
 Mode d’écriture
 
-En mode guidé, tu repasses chaque trait dans l’ordre : le trait à tracer est indiqué, puis le suivant apparaît après ton geste.
+Guidé : tu traces chaque trait de mémoire, dans l’ordre ; si tu te trompes, le trait à faire est indiqué. Libre : page blanche, tu écris de mémoire, puis la réponse s’affiche pour comparer avec ton dessin.
 
 Aucun élément ne correspond à cette sélection. Ajoute des mots ou change la source.
 
@@ -90,13 +94,23 @@ Quiz de correspondance
 
 # Retrouver le sens
 
-Associe le caractère à son pinyin ou à sa traduction française.
+Choisis de quoi vers quoi : caractère, pinyin ou français.
 
-Répondre avec
+On me donne
+
+Je réponds avec
 
 Format
 
 Éléments à inclure
+
+Unités à inclure
+
+Choisis les éléments
+
+Nombre d’éléments
+
+Laisse vide pour tout prendre. Exemple : 10 = les 10 premiers (ou derniers) de la sélection, dans l’ordre de ta liste.
 
 Aucun élément à interroger dans cette sélection.
 
@@ -142,7 +156,7 @@ Tes listes, mots, historique, niveaux de maîtrise et dates de révision sont co
 
 Format de données versionné avec migration automatique des versions précédentes.
 
-Important : ce fichier n’est pas synchronisé avec ton compte ChatGPT ou iCloud. Exporte-le régulièrement et conserve une copie ailleurs, surtout avant de changer de téléphone ou de navigateur.
+Important : ces données restent sur ce navigateur et ne sont pas synchronisées avec un autre appareil. Exporte-le régulièrement et conserve une copie ailleurs, surtout avant de changer de téléphone ou de navigateur.
 
 ## À propos
 
